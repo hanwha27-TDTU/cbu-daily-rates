@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-29",
+  "rows": [
+    {
+      "Ccy": "USD",
+      "Rate": "12253.71",
+      "Nominal": "1",
+      "Date": "29.12.2026"
+    },
+    {
+      "Ccy": "KRW",
+      "Rate": "9.15",
+      "Nominal": "1",
+      "Date": "29.12.2026"
+    },
+    {
+      "Ccy": "EUR",
+      "Rate": "13084.51",
+      "Nominal": "1",
+      "Date": "29.12.2026"
+    },
+    {
+      "Ccy": "JPY",
+      "Rate": "75.32",
+      "Nominal": "1",
+      "Date": "29.12.2026"
+    }
+  ],
+  "sources": [
+    "https://notarif.customs.uz/notarif/"
+  ]
+}
