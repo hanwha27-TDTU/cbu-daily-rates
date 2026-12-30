@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rows": [
     {
       "Ccy": "USD",
-      "Rate": "12301.66",
+      "Rate": "12303.85",
       "Nominal": "1",
-      "Date": "30.12.2026"
+      "Date": "31.12.2026"
     },
     {
       "Ccy": "KRW",
-      "Rate": "9.24",
+      "Rate": "9.23",
       "Nominal": "1",
-      "Date": "30.12.2026"
+      "Date": "31.12.2026"
     },
     {
       "Ccy": "EUR",
-      "Rate": "13136.94",
+      "Rate": "13049.46",
       "Nominal": "1",
-      "Date": "30.12.2026"
+      "Date": "31.12.2026"
     },
     {
       "Ccy": "JPY",
-      "Rate": "75.58",
+      "Rate": "75.73",
       "Nominal": "1",
-      "Date": "30.12.2026"
+      "Date": "31.12.2026"
     }
   ],
   "sources": [
-    "https://cbu.uz/ru/arkhiv-kursov-valyut/json/all/2026-12-30/"
+    "https://cbu.uz/ru/arkhiv-kursov-valyut/json/all/2026-12-31/"
   ]
 }
