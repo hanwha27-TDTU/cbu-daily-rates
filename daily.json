@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "rows": [
     {
       "Ccy": "USD",
@@ -27,6 +27,6 @@
     }
   ],
   "sources": [
-    "https://cbu.uz/ru/arkhiv-kursov-valyut/json/all/2027-01-01/"
+    "https://cbu.uz/ru/arkhiv-kursov-valyut/json/all/2027-01-02/"
   ]
 }
